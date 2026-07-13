@@ -1,0 +1,7 @@
+kagglehub
+google-cloud-storage
+google-cloud-bigquery
+python-dotenv
+pandas
+numpy
+pyarrow
