@@ -1,7 +1,7 @@
 # 📊 🤖 Pipeline ETL Automatizado — Credit Score Classification
 
 ### Bootcamp (Re)Start · Trilha Engenharia de Dados · Data Girls
-
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ---
 
 ## 📌 Sobre o Projeto
@@ -407,3 +407,8 @@ senha: airflow
 ## 👩‍💻 Autora:
 
 🎯 Feito com dedicação e muito aprendizado por **Taíta B. Ramos**.
+
+---
+
+## Licença
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
